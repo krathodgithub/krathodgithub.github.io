@@ -51,7 +51,7 @@ const Hero = () => {
           className="text-2xl md:text-4xl text-gray-700 font-display mb-6"
           variants={itemVariants}
         >
-          Full Stack Developer
+          Staff Engineer — Quality & Data Platforms
         </motion.h2>
 
         <motion.p

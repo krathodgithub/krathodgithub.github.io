@@ -58,7 +58,7 @@ const About = () => {
           className="space-y-4"
         >
           <h3 className="text-3xl font-bold font-display text-gray-900">
-            Hello! I'm a Senior Software Engineer (Quality)
+            Hello! I'm a Staff Engineer — Quality & Data Platforms
           </h3>
           <p className="text-lg text-gray-600 leading-relaxed">
             I specialize in building robust test automation frameworks and ensuring quality excellence

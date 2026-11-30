@@ -51,14 +51,14 @@ const Hero = () => {
           className="text-2xl md:text-4xl text-gray-700 font-display mb-6"
           variants={itemVariants}
         >
-          Staff Engineer — Quality & Data Platforms
+          Senior Engineer — Quality & Data Platforms
         </motion.h2>
 
         <motion.p
           className="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto"
           variants={itemVariants}
         >
-          Crafting beautiful, functional web experiences with modern technologies
+          Building AI agents that transform software quality
         </motion.p>
 
         <motion.div

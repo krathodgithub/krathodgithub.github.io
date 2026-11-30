@@ -29,8 +29,8 @@ const Hero = () => {
       className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-zinc-50 to-white relative overflow-hidden"
     >
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-500 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-zinc-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-zinc-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '2s' }}></div>
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-zinc-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '4s' }}></div>
       </div>
 
@@ -66,12 +66,12 @@ const Hero = () => {
           variants={itemVariants}
         >
           <Link to="projects" smooth={true} duration={500} offset={-80}>
-            <button className="px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-black rounded-full font-semibold hover:scale-105 transition-transform shadow-lg cursor-pointer">
+            <button className="px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-white rounded-full font-semibold hover:scale-105 transition-transform shadow-lg cursor-pointer">
               View My Work
             </button>
           </Link>
           <Link to="contact" smooth={true} duration={500} offset={-80}>
-            <button className="px-8 py-3 border-2 border-primary-500 text-primary-700 rounded-full font-semibold hover:bg-primary-500 hover:text-black transition-colors cursor-pointer">
+            <button className="px-8 py-3 border-2 border-primary-500 text-primary-700 rounded-full font-semibold hover:bg-primary-500 hover:text-white transition-colors cursor-pointer">
               Get In Touch
             </button>
           </Link>

@@ -7,18 +7,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Matte neon green (primary accent)
+        // Monochrome accent (black and greys)
         primary: {
-          50: '#f7fee7',
-          100: '#ecfccb',
-          200: '#d9f99d',
-          300: '#bef264',
-          400: '#b4e35a',
-          500: '#a3e635',
-          600: '#84cc16',
-          700: '#65a30d',
-          800: '#4d7c0f',
-          900: '#365314',
+          50: '#fafafa',
+          100: '#f4f4f5',
+          200: '#e4e4e7',
+          300: '#d4d4d8',
+          400: '#a1a1aa',
+          500: '#52525b',
+          600: '#3f3f46',
+          700: '#27272a',
+          800: '#18181b',
+          900: '#09090b',
         },
         // Charcoal greys (secondary accent, replaces the old blue)
         secondary: {

@@ -224,7 +224,7 @@ const Contact = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              className={`w-full px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-black rounded-lg font-semibold transition-all shadow-lg ${
+              className={`w-full px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-white rounded-lg font-semibold transition-all shadow-lg ${
                 isSubmitting
                   ? 'opacity-70 cursor-not-allowed'
                   : 'hover:scale-105'

@@ -23,9 +23,11 @@ const Timeline = ({ items }) => {
                 <div className="text-2xl text-primary-500">
                   {item.type === 'work' ? <FaBriefcase /> : <FaGraduationCap />}
                 </div>
-                <span className="text-sm font-semibold text-primary-600 bg-primary-100 px-3 py-1 rounded-full">
-                  {item.period}
-                </span>
+                {item.period && (
+                  <span className="text-sm font-semibold text-primary-600 bg-primary-100 px-3 py-1 rounded-full">
+                    {item.period}
+                  </span>
+                )}
               </div>
 
               <h3 className="text-xl font-bold text-gray-900 mb-1 font-display">

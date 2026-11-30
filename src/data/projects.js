@@ -26,10 +26,10 @@ export const projects = [
   {
     id: 3,
     title: "Product Price Prediction with RAG",
-    description: "ML-powered price predictor using fine-tuned LLaMA-2 and RAG architecture",
-    longDescription: "Created an intelligent price prediction system using fine-tuned LLaMA-2 model combined with Retrieval Augmented Generation (RAG). The system analyzes historical product data, market trends, and competitor pricing to provide accurate price predictions. Implements vector database for efficient similarity search and context retrieval.",
+    description: "ML-powered price predictor using fine-tuned Llama-2 and RAG architecture",
+    longDescription: "Created an intelligent price prediction system using fine-tuned Llama-2 model combined with Retrieval Augmented Generation (RAG). The system analyzes historical product data, market trends, and competitor pricing to provide accurate price predictions. Implements vector database for efficient similarity search and context retrieval.",
     image: "/images/projects/price-predictor.jpg",
-    techStack: ["Python", "LLaMA-2", "RAG", "ChromaDB", "LangChain", "Pandas"],
+    techStack: ["Python", "Llama-2", "RAG", "ChromaDB", "LangChain", "Pandas"],
     liveUrl: "",
     githubUrl: "https://github.com/krathodgithub",
     category: "AI/ML",

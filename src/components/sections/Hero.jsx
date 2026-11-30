@@ -26,12 +26,12 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-100 via-purple-100 to-secondary-100 relative overflow-hidden"
+      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-zinc-50 to-white relative overflow-hidden"
     >
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow"></div>
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-500 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow"></div>
         <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '2s' }}></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-secondary-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '4s' }}></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-zinc-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '4s' }}></div>
       </div>
 
       <motion.div
@@ -48,14 +48,14 @@ const Hero = () => {
         </motion.h1>
 
         <motion.h2
-          className="text-2xl md:text-4xl text-gray-700 font-display mb-6"
+          className="text-2xl md:text-4xl text-zinc-700 font-display mb-6"
           variants={itemVariants}
         >
           Senior Engineer — Quality & Data Platforms
         </motion.h2>
 
         <motion.p
-          className="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto"
+          className="text-lg md:text-xl text-zinc-600 mb-8 max-w-2xl mx-auto"
           variants={itemVariants}
         >
           Building AI agents that transform software quality
@@ -66,12 +66,12 @@ const Hero = () => {
           variants={itemVariants}
         >
           <Link to="projects" smooth={true} duration={500} offset={-80}>
-            <button className="px-8 py-3 bg-gradient-to-r from-primary-500 to-purple-500 text-white rounded-full font-semibold hover:scale-105 transition-transform shadow-lg cursor-pointer">
+            <button className="px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-black rounded-full font-semibold hover:scale-105 transition-transform shadow-lg cursor-pointer">
               View My Work
             </button>
           </Link>
           <Link to="contact" smooth={true} duration={500} offset={-80}>
-            <button className="px-8 py-3 border-2 border-primary-500 text-primary-500 rounded-full font-semibold hover:bg-primary-500 hover:text-white transition-colors cursor-pointer">
+            <button className="px-8 py-3 border-2 border-primary-500 text-primary-700 rounded-full font-semibold hover:bg-primary-500 hover:text-black transition-colors cursor-pointer">
               Get In Touch
             </button>
           </Link>
@@ -83,7 +83,7 @@ const Hero = () => {
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
       >
-        <FaArrowDown className="text-2xl text-gray-600" />
+        <FaArrowDown className="text-2xl text-zinc-600" />
       </motion.div>
     </section>
   )

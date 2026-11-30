@@ -8,8 +8,8 @@
   }
 
   body {
-    @apply bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50;
-    @apply text-gray-900;
+    @apply bg-gradient-to-br from-white via-zinc-50 to-white;
+    @apply text-zinc-900;
   }
 }
 
@@ -19,7 +19,7 @@
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-primary-500 via-purple-500 to-secondary-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-700 via-primary-600 to-primary-500 bg-clip-text text-transparent;
   }
 
   .card-hover {

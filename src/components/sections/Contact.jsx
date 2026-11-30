@@ -113,43 +113,43 @@ const Contact = () => {
           transition={{ duration: 0.6 }}
         >
           <h3 className="text-2xl font-bold font-display mb-6">Let's Connect</h3>
-          <p className="text-gray-600 mb-8">
+          <p className="text-zinc-600 mb-8">
             I'm always open to discussing new projects, creative ideas, or opportunities
             to be part of your vision. Feel free to reach out!
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="flex items-center gap-4">
-              <div className="text-2xl text-primary-500">
+              <div className="text-2xl text-primary-700">
                 <FaEnvelope />
               </div>
               <div>
                 <p className="font-semibold">Email</p>
-                <a href="mailto:rathod.kaushik@gmail.com" className="text-gray-600 hover:text-primary-500">
+                <a href="mailto:rathod.kaushik@gmail.com" className="text-zinc-600 hover:text-primary-700">
                   rathod.kaushik@gmail.com
                 </a>
               </div>
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="text-2xl text-primary-500">
+              <div className="text-2xl text-primary-700">
                 <FaPhone />
               </div>
               <div>
                 <p className="font-semibold">Phone</p>
-                <a href="tel:+14088322595" className="text-gray-600 hover:text-primary-500">
+                <a href="tel:+14088322595" className="text-zinc-600 hover:text-primary-700">
                   +1 (408) 832-2595
                 </a>
               </div>
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="text-2xl text-primary-500">
+              <div className="text-2xl text-primary-700">
                 <FaMapMarkerAlt />
               </div>
               <div>
                 <p className="font-semibold">Location</p>
-                <p className="text-gray-600">Bay Area, CA</p>
+                <p className="text-zinc-600">Bay Area, CA</p>
               </div>
             </div>
           </div>
@@ -168,7 +168,7 @@ const Contact = () => {
         >
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
-              <label htmlFor="name" className="block text-sm font-semibold text-gray-700 mb-2">
+              <label htmlFor="name" className="block text-sm font-semibold text-zinc-700 mb-2">
                 Your Name
               </label>
               <input
@@ -178,7 +178,7 @@ const Contact = () => {
                 value={formData.name}
                 onChange={handleChange}
                 className={`w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 transition-colors ${
-                  errors.name ? 'border-red-500' : 'border-gray-300'
+                  errors.name ? 'border-red-500' : 'border-zinc-300'
                 }`}
                 placeholder="John Doe"
               />
@@ -186,7 +186,7 @@ const Contact = () => {
             </div>
 
             <div>
-              <label htmlFor="email" className="block text-sm font-semibold text-gray-700 mb-2">
+              <label htmlFor="email" className="block text-sm font-semibold text-zinc-700 mb-2">
                 Your Email
               </label>
               <input
@@ -196,7 +196,7 @@ const Contact = () => {
                 value={formData.email}
                 onChange={handleChange}
                 className={`w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 transition-colors ${
-                  errors.email ? 'border-red-500' : 'border-gray-300'
+                  errors.email ? 'border-red-500' : 'border-zinc-300'
                 }`}
                 placeholder="john@example.com"
               />
@@ -204,7 +204,7 @@ const Contact = () => {
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-sm font-semibold text-gray-700 mb-2">
+              <label htmlFor="message" className="block text-sm font-semibold text-zinc-700 mb-2">
                 Your Message
               </label>
               <textarea
@@ -214,7 +214,7 @@ const Contact = () => {
                 onChange={handleChange}
                 rows="5"
                 className={`w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 transition-colors resize-none ${
-                  errors.message ? 'border-red-500' : 'border-gray-300'
+                  errors.message ? 'border-red-500' : 'border-zinc-300'
                 }`}
                 placeholder="Tell me about your project..."
               />
@@ -224,7 +224,7 @@ const Contact = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              className={`w-full px-8 py-3 bg-gradient-to-r from-primary-500 to-purple-500 text-white rounded-lg font-semibold transition-all shadow-lg ${
+              className={`w-full px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-700 text-black rounded-lg font-semibold transition-all shadow-lg ${
                 isSubmitting
                   ? 'opacity-70 cursor-not-allowed'
                   : 'hover:scale-105'

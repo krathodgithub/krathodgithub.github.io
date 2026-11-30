@@ -20,11 +20,11 @@ const Navigation = () => {
           <Link to="home" smooth={true} duration={500}>
             <div className="cursor-pointer group relative">
               <div className="text-4xl font-black font-display tracking-tight relative">
-                <span className="bg-gradient-to-r from-primary-500 via-purple-500 to-secondary-500 bg-clip-text text-transparent drop-shadow-sm">
+                <span className="bg-gradient-to-r from-primary-700 via-primary-600 to-primary-500 bg-clip-text text-transparent drop-shadow-sm">
                   KR
                 </span>
               </div>
-              <div className="h-1 w-0 group-hover:w-full bg-gradient-to-r from-primary-500 via-purple-500 to-secondary-500 transition-all duration-500 rounded-full"></div>
+              <div className="h-1 w-0 group-hover:w-full bg-gradient-to-r from-primary-700 via-primary-600 to-primary-500 transition-all duration-500 rounded-full"></div>
             </div>
           </Link>
 
@@ -37,8 +37,8 @@ const Navigation = () => {
                 duration={500}
                 offset={-80}
                 spy={true}
-                activeClass="text-primary-500 font-semibold"
-                className="cursor-pointer hover:text-primary-500 transition-colors duration-300"
+                activeClass="text-primary-700 font-semibold"
+                className="cursor-pointer hover:text-primary-700 transition-colors duration-300"
               >
                 {link.label}
               </Link>
@@ -46,7 +46,7 @@ const Navigation = () => {
           </div>
 
           <button
-            className="md:hidden text-2xl text-gray-700 hover:text-primary-500 transition-colors"
+            className="md:hidden text-2xl text-zinc-700 hover:text-primary-700 transition-colors"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
           >
@@ -65,7 +65,7 @@ const Navigation = () => {
                 offset={-80}
                 spy={true}
                 onClick={() => setIsOpen(false)}
-                className="block hover:text-primary-500 transition-colors cursor-pointer text-gray-700 font-medium"
+                className="block hover:text-primary-700 transition-colors cursor-pointer text-zinc-700 font-medium"
               >
                 {link.label}
               </Link>

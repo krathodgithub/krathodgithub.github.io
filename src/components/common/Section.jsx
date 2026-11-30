@@ -19,7 +19,7 @@ const Section = ({
             </h2>
           )}
           {subtitle && (
-            <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg md:text-xl text-zinc-600 max-w-2xl mx-auto">
               {subtitle}
             </p>
           )}
